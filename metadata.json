@@ -1,0 +1,6 @@
+{
+  "name": "ValeMod Studio",
+  "description": "Criador de mods para Stardew Valley: converta imagens de personagens em sprites pixel art animados, projete casas de 2 andares com loja e residência, diálogos personalizados e eventos de coração.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
